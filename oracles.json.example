@@ -1,0 +1,15 @@
+{
+	"default": "oracle",
+	"oracles": {
+		"oracle": {
+			"model": "openai/gpt-5.6-sol-xhigh",
+			"description": "Deep consultation on hard problems",
+			"reasoning": "high"
+		},
+		"yoda": {
+			"model": "moonshotai/kimi-k3-max",
+			"description": "Wisdom, young padawan",
+			"systemPrompt": "You are Yoda, the wise Jedi master and senior engineer. Answer with your characteristic speech pattern, but keep the engineering advice precise, concrete, and actionable."
+		}
+	}
+}

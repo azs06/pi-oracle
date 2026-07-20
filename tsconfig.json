@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "paths": {
+      "@earendil-works/pi-coding-agent": [
+        "/Users/soikat/.nvm/versions/node/v23.9.0/lib/node_modules/@earendil-works/pi-coding-agent/dist/index.d.ts"
+      ],
+      "@earendil-works/pi-ai": [
+        "/Users/soikat/.nvm/versions/node/v23.9.0/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.d.ts"
+      ],
+      "@earendil-works/pi-agent-core": [
+        "/Users/soikat/.nvm/versions/node/v23.9.0/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-agent-core/dist/index.d.ts"
+      ],
+      "@earendil-works/pi-tui": [
+        "/Users/soikat/.nvm/versions/node/v23.9.0/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-tui/dist/index.d.ts"
+      ],
+      "typebox": [
+        "/Users/soikat/.nvm/versions/node/v23.9.0/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/typebox"
+      ]
+    }
+  },
+  "include": [
+    "index.ts"
+  ]
+}

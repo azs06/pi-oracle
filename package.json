@@ -1,0 +1,9 @@
+{
+	"name": "pi-oracle",
+	"version": "0.1.0",
+	"description": "Consult named oracle (stronger) models from within a pi session",
+	"type": "module",
+	"pi": {
+		"extensions": ["./index.ts"]
+	}
+}
